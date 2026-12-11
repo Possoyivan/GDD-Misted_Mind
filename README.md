@@ -1,10 +1,10 @@
-# [TÍTULO POR DECIDIR]
+# [Misted Mind (GDD)]
 
 > Survival horror psicológico con estética de novela visual, ambientado en una isla de Japón cubierta por una niebla tóxica.
 
-**Autores:** [Nombre 1] y [Nombre 2]
+**Autores:** [Carreira Corral Iván] y [Artunduaga Artunduaga Juan David]
 **Asignatura:** DXPP · Tarea P1.0 — GDD del proyecto de juego ideal
-**Estado del documento:** borrador inicial (v0.1)
+**Estado del documento:** borrador inicial (v0.1.1)
 
 ---
 
@@ -29,4 +29,4 @@ Se incorporarán más adelante si el proyecto lo requiere.
 
 ## Uso de IA en este documento
 
-Parte del formateo a Markdown se ha hecho con ayuda de una IA (Claude), a partir de un documento de ideas escrito por nosotros. Las ideas, la historia y las mecánicas son nuestras; la IA se ha usado para reorganizar el contenido siguiendo la estructura de la plantilla [GDDMarkdownTemplate](https://github.com/LazyHatGuy/GDDMarkdownTemplate).
+Parte de la base del formateo a Markdown se ha hecho, a partir de nuestro borrador en un [.docx](https://docs.google.com/document/d/1lnHqquZ1lG6LFHx-ctSGDDT3lRh9vIOTt9NVMS7i8R8/edit?usp=sharing) con nuestras ideas, con la guia de una IA (Claude). Las ideas, la historia y las mecánicas son nuestras, los archivos también; la IA se ha usado para guiarnos con el contenido al principio, siguiendo la estructura de la plantilla [GDDMarkdownTemplate](https://github.com/LazyHatGuy/GDDMarkdownTemplate).
